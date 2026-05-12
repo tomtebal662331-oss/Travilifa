@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travilifa</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<!-- Header + Hero -->
+<header class="hero-header">
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark py-3">
+    <div class="container">
+      <a class="navbar-brand fs-2 fw-bold" href="#">Travilifa</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class=" collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav gap-lg-1">
+          <li class="nav-item"><a class="nav-link text-white" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#">Discover</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#">Services</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#">News</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#">About Us</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Content -->
+  <div class="hero-content">
+    <div class="container text-center text-white">
+      <h1 class="display-5 fw-semibold mb-3">Explore the world with a smile..</h1>
+      <p class="mb-4 mx-auto hero-desc">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquam, purus sit amet luctus venenatis, lectus magna fringilla urna, porttitor rhoncus dolor purus non enim praesent elementum facilisis leo.
+      </p>
+      
+      <form class="search-form mx-auto">
+        <div class="input-group input-group-lg search-group">
+          <span class="input-group-text bg-white border-0">
+            <i class="bi bi-crosshair"></i>
+          </span>
+          <input 
+            type="search" 
+            class="form-control border-0 search-input" 
+            placeholder="Search for places to visit"
+            aria-label="Search"
+          >
+          <button class="btn btn-success px-4" type="submit">
+            Find trip now <i class="bi bi-search ms-1"></i>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</header>
+
+<div id="results" class="container py-5"></div>
+
+<!-- Travelers Point Section -->
+<section class="travelers-point py-5">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      
+      <!-- Images Collage - Left -->
+      <div class="col-lg-6">
+        <div class="images-collage">
+          <img src="./scr/1-R.jpg" alt="Mountain" class="img-main">
+          <img src="./scr/1-B.jpg" alt="Venice" class="img-center">
+          <img src="./scr/1-T.jpg" alt="Bridge" class="img-top">
+        </div>
+      </div>
+
+      <!-- Content - Right -->
+      <div class="col-lg-6">
+        <p class="section-subtitle mb-2">Travelers Point</p>
+        <h2 class="section-title display-6 fw-bold mb-3">We help to find your dream place</h2>
+        <p class="text-muted mb-4">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquam, purus sit amet luctus venenatis, lectus magna fringilla urna, porttitor rhoncus dolor purus non enim praesent elementum facilisis leo, vel fringilla est ullamcorper eget nulla facilisi
+        </p>
+
+        <div class="row g-4 stats">
+          <div class="col-6">
+            <h3 class="stat-number">100+</h3>
+            <p class="stat-label">Holiday Package</p>
+          </div>
+          <div class="col-6">
+            <h3 class="stat-number">172</h3>
+            <p class="stat-label">Hotels</p>
+          </div>
+          <div class="col-6">
+            <h3 class="stat-number">68</h3>
+            <p class="stat-label">Elite Transportation</p>
+          </div>
+          <div class="col-6">
+            <h3 class="stat-number">32M+</h3>
+            <p class="stat-label">we help to find your dream place</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Top Destination Section -->
+<section class="top-destination py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="section-subtitle mb-2">Top Destination</p>
+      <h2 class="section-title display-6 fw-bold">Discover your love</h2>
+    </div>
+
+    <div class="row g-4" id="destinations-grid">
+      
+      <!-- Card 1 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm destination-card">
+          <img src="./scr/1.jpg" class="card-img-top" alt="Kepulauan Wakatobi">
+          <div class="card-body">
+            <h5 class="card-title fw-semibold text-center mb-3">Kepulauan Wakatobi</h5>
+            <div class="d-flex justify-content-between align-items-center text-muted">
+              <span>Rp.9,5jt</span>
+              <span><i class="bi bi-send-fill me-1"></i>12 days for trip</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm destination-card">
+          <img src="./scr/2.jpg" class="card-img-top" alt="Raja Ampat">
+          <div class="card-body">
+            <h5 class="card-title fw-semibold text-center mb-3">Raja Ampat, Papua Barat</h5>
+            <div class="d-flex justify-content-between align-items-center text-muted">
+              <span>Rp.20,5jt</span>
+              <span><i class="bi bi-send-fill me-1"></i>14 days for trip</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm destination-card">
+          <img src="./scr/3.jpg" class="card-img-top" alt="Taman Nasional Bromo">
+          <div class="card-body">
+            <h5 class="card-title fw-semibold text-center mb-3">Taman Nasional Bromo</h5>
+            <div class="d-flex justify-content-between align-items-center text-muted">
+              <span>Rp.9,5jt</span>
+              <span><i class="bi bi-send-fill me-1"></i>7 days for trip</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm destination-card">
+          <img src="./scr/3.jpg" class="card-img-top" alt="Gili Trawangan">
+          <div class="card-body">
+            <h5 class="card-title fw-semibold text-center mb-3">Gili Trawangan, Lombok</h5>
+            <div class="d-flex justify-content-between align-items-center text-muted">
+              <span>Rp.6,5jt</span>
+              <span><i class="bi bi-send-fill me-1"></i>7 days for trip</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm destination-card">
+          <img src="./scr/1.jpg" class="card-img-top" alt="Taman Nasional Bunaken">
+          <div class="card-body">
+            <h5 class="card-title fw-semibold text-center mb-3">Taman Nasional Bunaken</h5>
+            <div class="d-flex justify-content-between align-items-center text-muted">
+              <span>Rp.10,5jt</span>
+              <span><i class="bi bi-send-fill me-1"></i>9 days for trip</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm destination-card">
+          <img src="./scr/1-T.jpg" class="card-img-top" alt="Taman Nasional Komodo">
+          <div class="card-body">
+            <h5 class="card-title fw-semibold text-center mb-3">Taman Nasional Komodo</h5>
+            <div class="d-flex justify-content-between align-items-center text-muted">
+              <span>Rp.7,5jt</span>
+              <span><i class="bi bi-send-fill me-1"></i>7 days for trip</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Testimonial Section Carousel -->
+<section class="testimonial py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="section-subtitle mb-2">Testimonial</p>
+      <h2 class="section-title display-6 fw-bold">What they say about us</h2>
+    </div>
+
+    <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+      <div class="carousel-inner">
+        
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <div class="row g-4">
+            <div class="col-12 col-md-4">
+              <div class="card h-100 border-0 shadow-sm testimonial-card text-center p-4">
+                <div class="avatar-circle mb-3 mx-auto"></div>
+                <h5 class="fw-semibold mb-3">Robert<br>John K.</h5>
+                <p class="text-muted mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquam, purus sit amet luctus venenatis</p>
+              </div>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="card h-100 border-0 shadow-sm testimonial-card text-center p-4">
+                <div class="avatar-circle mb-3 mx-auto"></div>
+                <h5 class="fw-semibold mb-3">Sarah<br>Miller</h5>
+                <p class="text-muted mb-0">Amazing experience! The trip was perfectly organized and the destinations were breathtaking.</p>
+              </div>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="card h-100 border-0 shadow-sm testimonial-card text-center p-4">
+                <div class="avatar-circle mb-3 mx-auto"></div>
+                <h5 class="fw-semibold mb-3">Ahmed<br>Ali</h5>
+                <p class="text-muted mb-0">Best travel agency ever. Professional team and unforgettable memories. Highly recommended!</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <div class="row g-4">
+            <div class="col-12 col-md-4">
+              <div class="card h-100 border-0 shadow-sm testimonial-card text-center p-4">
+                <div class="avatar-circle mb-3 mx-auto"></div>
+                <h5 class="fw-semibold mb-3">Emma<br>Wilson</h5>
+                <p class="text-muted mb-0">Everything was smooth from booking to return. Will definitely use their service again.</p>
+              </div>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="card h-100 border-0 shadow-sm testimonial-card text-center p-4">
+                <div class="avatar-circle mb-3 mx-auto"></div>
+                <h5 class="fw-semibold mb-3">David<br>Chen</h5>
+                <p class="text-muted mb-0">The guides were knowledgeable and friendly. Made our vacation truly special and stress-free.</p>
+              </div>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="card h-100 border-0 shadow-sm testimonial-card text-center p-4">
+                <div class="avatar-circle mb-3 mx-auto"></div>
+                <h5 class="fw-semibold mb-3">Maria<br>Garcia</h5>
+                <p class="text-muted mb-0">Incredible destinations and excellent customer service. Worth every penny spent!</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- arrows-->
+      <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      </button>
+
+      <!-- Points -->
+      <div class="carousel-indicators position-relative mt-5">
+        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1"></button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer-section">
+  <div class="container">
+    <div class="row py-5 g-4">
+      
+      <!-- TRAVILIFA -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <h5 class="footer-title mb-4">TRAVILIFA</h5>
+        <p class="footer-text">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquam, purus sit amet luctus venenatis, lectus magna fringilla urna, porttitor rhoncus dolor purus non enim praesent elementum facilisis leo, vel
+        </p>
+      </div>
+
+      <!-- LINKS -->
+      <div class="col-6 col-md-3 col-lg-2">
+        <h5 class="footer-title mb-4">LINKS</h5>
+        <ul class="list-unstyled footer-links">
+          <li class="mb-2"><a href="#">Discover</a></li>
+          <li class="mb-2"><a href="#">Special Deals</a></li>
+          <li class="mb-2"><a href="#">Services</a></li>
+          <li class="mb-2"><a href="#">Community</a></li>
+          <li class="mb-2"><a href="#">About Us</a></li>
+        </ul>
+      </div>
+
+      <!-- SERVICES -->
+      <div class="col-6 col-md-3 col-lg-3">
+        <h5 class="footer-title mb-4">SERVICES</h5>
+        <ul class="list-unstyled footer-links">
+          <li class="mb-2"><a href="#">About Us</a></li>
+          <li class="mb-2"><a href="#">Blog & Articles</a></li>
+          <li class="mb-2"><a href="#">Term and Condition</a></li>
+          <li class="mb-2"><a href="#">Privacy Policy</a></li>
+          <li class="mb-2"><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- CONTACT -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <h5 class="footer-title mb-4">CONTACT</h5>
+        <ul class="list-unstyled footer-contact">
+          <li class="mb-3">
+            <i class="bi bi-house-door-fill me-2"></i>
+            <span>Egypt</span>
+          </li>
+          <li class="mb-3">
+            <i class="bi bi-envelope-fill me-2"></i>
+            <span>AbdulRahman.Touba@gmail.com</span>
+          </li>
+          <li class="mb-3">
+            <i class="bi bi-telephone-fill me-2"></i>
+            <span>+20 1012345678</span>
+          </li>
+          <li class="mb-3">
+            <i class="bi bi-printer-fill me-2"></i>
+            <span>+20 1012345678</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Copyright + Social -->
+    <div class="footer-bottom py-4">
+      <div class="row align-items-center">
+        <div class="col-12 col-md-6 text-center text-md-start mb-3 mb-md-0">
+          <p class="mb-0">© 2024 Copyright : Eng/Abdul Rahman Touba</p>
+        </div>
+        <div class="col-12 col-md-6">
+          <div class="social-icons d-flex justify-content-center justify-content-md-end gap-2">
+            <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+            <a href="#" class="social-icon"><i class="bi bi-google"></i></a>
+            <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./main.js"></script>
+</body>
+</html>
